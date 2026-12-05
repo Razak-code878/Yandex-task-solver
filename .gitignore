@@ -1,0 +1,14 @@
+# Virtual environment & IDE
+.venv/
+.idea/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment variables & local secrets
+.env
+*.local
