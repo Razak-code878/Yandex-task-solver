@@ -13,4 +13,7 @@ __pycache__/
 .env
 *.local
 
+# DB
 .png
+media/
+*.db
