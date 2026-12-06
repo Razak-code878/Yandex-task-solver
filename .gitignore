@@ -12,3 +12,5 @@ __pycache__/
 # Environment variables & local secrets
 .env
 *.local
+
+.png
